@@ -9,7 +9,7 @@ A simple, clean task management application built with a **Spring Boot REST API*
 ## Prerequisites
 - **Java**: JDK 21
 - **Node.js**: Version 20.13+
-- **MySQL Database**: A local instance running on port `3306` with a database named `todo-app` (configured with username `root` and password `saishiva12345`).
+- **MySQL Database**: A local instance running on port `3306` with a database named `todo-app` (configured with username `root` and password `XXXX`).
 
 ---
 
